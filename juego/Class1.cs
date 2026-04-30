@@ -102,6 +102,10 @@ namespace juego
             }
             resistencia -= 10;
         }
+        public void quitarVida(int cantidad)
+        {
+            vida -= cantidad;
+        }
 
     }
 }

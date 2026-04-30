@@ -84,5 +84,14 @@ namespace UnitTestProject1
         {
             Jugador j = new Jugador(null);
         }
+        [TestMethod]
+        public void QuitarVida_ReduceCorrectamente()
+        {
+            Jugador j = new Jugador("Ash");
+
+            j.quitarVida(20);
+
+            Assert.AreEqual(80, j.GetVida());
+        }
     }
 }

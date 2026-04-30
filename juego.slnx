@@ -1,4 +1,4 @@
 <Solution>
   <Project Path="juego/juego.csproj" />
-  <Project Path="UnitTestProject1/UnitTestProject1.csproj" />
+  <Project Path="UnitTestProject1/UnitTestProject1.csproj" Id="e0e55868-7db8-4bb8-962e-44dc60faebe6" />
 </Solution>
